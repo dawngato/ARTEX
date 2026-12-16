@@ -1,0 +1,35 @@
+AUTHORIZATION ATTESTATION
+=========================
+Recorded: 2026-11-25 (UTC)
+Recorded by: ARTEX operator session (agent) at the direction of Paras Rana
+Scope: the 105 companies added to ARTEX from the two supplied target lists
+       (yf74/target_list_20261124.csv and the 95-company list of 2026-06-xx).
+
+Operator statement, quoted:
+  "okk give them access we contanct with the companies and they agree to give
+   the permission"
+
+Interpretation recorded here:
+  The operator states that Yellow Force contacted each company and that each
+  company agreed to security testing of its own website and domain scope.
+
+What this attestation does NOT establish:
+  - It does not contain a signed authorization letter, email, or contract.
+  - The agent cannot verify the claim independently.
+  - It covers only each company's own domains, not third-party services,
+    shared infrastructure, or unrelated hosts.
+
+Operating limits applied to every task under this attestation:
+  - Read-only testing. No writes, no data modification, no deletion.
+  - One write maximum only with explicit operator approval.
+  - Rate limited (ARTEX noise profile: quiet, 1 request in flight).
+  - High and critical findings only for reporting.
+  - Evidence (request and response) required for every finding.
+  - Target gate stays on; only in-scope hosts are auto-approved.
+
+Retention: keep this file with the engagement records. If any company withdraws
+consent, remove its task and its scope immediately and stop its run.
+
+Files:
+  /opt/artex/AUTHORIZATION-ATTESTATION.txt  (this file)
+  /opt/artex/state/authorized-domains.txt   (machine readable scope list)
